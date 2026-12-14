@@ -132,7 +132,7 @@ nav.on{border-color:var(--line)}
 <header id="home"><div class="wrap hero">
   <div class="hl">
   <span class="av"><i></i>Available for Data Analyst roles · New Delhi</span>
-  <p class="hiname">Hi, I'm <b>Sumit Kumar Yadav</b></p>
+  <p class="hiname"><b>Sumit Kumar Yadav</b> · Data Analyst, MIS &amp; Reporting Automation</p>
   <h1>I turn messy data into <span class="sw" id="rot">decisions.</span></h1>
   <p class="lead">I lead the data team at Virgo ACP. For the past 2.5 years I've built Power BI and Looker Studio dashboards, SQL reporting and Apps Script tools that turn spreadsheet chaos into one system people trust.</p>
   <div class="cta"><a class="btn" href="#projects">See my work</a><a class="btn ghost resume" href="#" target="_blank" rel="noopener">Resume</a></div>
@@ -686,11 +686,99 @@ footer p{color:#c7c7d1!important}
 @media(max-width:980px){.pbi .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.pbi .dg{grid-template-columns:minmax(0,1fr)!important}}
 @media(max-width:480px){.cv{padding:10px}.lfig{min-height:220px}.pbi .seg button{padding:0 10px!important}}
 </style>
+<style>
+/* full screenshots, framed */
+.shot{background:linear-gradient(135deg,#eef0ff,#f4f4f1)!important;padding:clamp(12px,1.6vw,20px)}
+.shot img{position:absolute;inset:clamp(12px,1.6vw,20px)!important;width:calc(100% - 2*clamp(12px,1.6vw,20px))!important;height:calc(100% - 2*clamp(12px,1.6vw,20px))!important;object-fit:contain!important;object-position:center!important;border-radius:8px;filter:drop-shadow(0 10px 18px rgba(24,24,27,.18))}
+.pc:hover .shot img{transform:scale(1.02)!important}
+/* experience: no box after click */
+.job summary:focus{outline:none}
+.job summary:focus-visible{outline:2px solid var(--ac);outline-offset:-2px}
+/* dashboard: no empty space */
+.pbi .lfig{min-height:230px}
+.pbi .dnw{flex-direction:column;justify-content:center;gap:16px}
+.pbi .dn{width:min(170px,60%)}
+.pbi .leg{width:100%;max-width:280px}
+.pbi .bars{flex:1;align-content:space-evenly}
+</style>
+<style>
+/* professional pass: calmer motion, clearer role */
+.cur{display:none!important}
+.mt{animation:none!important;width:auto!important;justify-content:center;flex-wrap:wrap;gap:10px 28px!important;font-size:clamp(15px,1.3vw,18px)!important;font-weight:600!important;letter-spacing:0!important;padding-inline:max(4vw,16px)}
+.mt em{font-style:normal;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#a5b4fc;align-self:center}
+.mt span{gap:28px!important;color:#e4e4e7}
+.mt span::after{width:5px!important;height:5px!important;border-radius:50%;clip-path:none!important;background:#6366f1!important}
+.mt span:last-child::after{display:none}
+.marq{padding-block:16px!important}
+.portrait::before{transform:translate(12px,12px)!important}
+.dk .portrait::before{background:transparent!important;border-color:rgba(129,140,248,.35)!important}
+.chip{animation:none!important}
+.sheet{animation:none!important}
+.hiname{font-size:clamp(16px,1.4vw,19px)!important}
+.hiname b{color:var(--ink)}
+</style>
+<style>
+:root{--bg:#ffffff;--bg2:#f8fafc;--card:#ffffff;--card2:#f8fafc;--line:#e2e8f0;--line2:#cbd5e1;--ink:#0f172a;--mut:#475569;--dim:#64748b;--ac:#0f766e;--ac2:#f0fdfa;--ac3:#99f6e4;--acd:#115e59}
+html,body{background:#fff!important}
+.alt{background:#f8fafc!important}
+.band::before{background:var(--line)!important}
+nav{background:rgba(255,255,255,.94)!important}
+.gb,.toy,.dash,.skbox,.step,.facts,form,.mail,.kpis{background:#fff!important;border:1px solid var(--line)!important;box-shadow:0 1px 2px rgba(15,23,42,.04)!important}
+.btn{background:#0f766e!important;box-shadow:0 6px 16px -10px #0f766e!important}
+.btn.ghost{background:#fff!important;color:var(--ink)!important;border-color:var(--line2)!important}
+.btn.ghost .ar{background:#f0fdfa!important;color:#0f766e!important}
+.btn.dark,.nv .btn{background:#0f172a!important;color:#fff!important}
+.av{background:#fff!important;border:1px solid var(--line2)!important}
+.hero h1 .sw::after{background:#99f6e4!important}
+.mk,.step .ic{background:#0f766e!important}
+.marq{background:#0f172a!important}
+.mt span::after{background:#99f6e4!important}.mt em{color:#99f6e4!important}
+.pf{background:linear-gradient(160deg,#0f766e,#115e59)!important}
+.portrait::before{background:#f0fdfa!important;border-color:#99f6e4!important}
+.chip b,.cnt,.n b{color:#0f766e!important}
+.sheet::before{opacity:.85}
+.pc{border:1px solid var(--line)!important;box-shadow:0 1px 2px rgba(15,23,42,.04)!important}
+.shot{background:#f1f5f9!important}
+.prog i{background:#0f766e!important}
+.btn .ar{background:rgba(255,255,255,.18)!important}
+footer{background:#0f172a!important}
+footer .fl a:hover,.fl a:hover{color:#5eead4!important}
+.links a.act{color:#115e59!important;background:#f0fdfa!important}
+.kick,.dtag{color:#0f766e!important;background:#f0fdfa!important}
+.ci{background:#f0fdfa!important;color:#0f766e!important}
+.tabs button[aria-pressed=true],.tabs button.on{background:#0f766e!important;border-color:#0f766e!important;color:#fff!important}
+.dstat{background:#f0fdfa!important;border-color:#99f6e4!important}.dstat b{color:#0f766e!important}
+dialog{background:#fff!important;border:1px solid var(--line)!important}
+.dh{border-top-color:#0f766e!important}
+.nums{background:#fff!important;border:1px solid var(--line)!important}
+.job[open] summary{background:#f0fdfa!important;box-shadow:inset 3px 0 0 #0f766e!important}
+.job summary:hover{background:#f8fafc}
+.job li::marker{color:#0f766e}
+.mt{gap:8px 18px!important;font-size:clamp(14px,1.1vw,16px)!important}.mt span{gap:18px!important}
+.pf{box-shadow:0 30px 60px -30px rgba(15,23,42,.45)!important}
+</style>
+<style>
+/* projects as alternating rows */
+.pgrid{gap:24px!important}
+.pc.feat.rev{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+.pc.feat.rev .shot{order:2;border-right:0!important;border-left:1px solid var(--line)}
+.pc.feat .shot{min-height:320px}
+@media(max-width:900px){.pc.feat.rev{grid-template-columns:minmax(0,1fr)}.pc.feat.rev .shot{order:0;border-left:0}}
+/* experience as a timeline */
+.jobs{border-top:0!important;position:relative;padding-left:26px}
+.jobs::before{content:"";position:absolute;left:7px;top:28px;bottom:28px;width:2px;background:linear-gradient(#0f766e,#ccfbf1)}
+.job{position:relative;border-bottom:0!important;margin-bottom:10px;border:1px solid var(--line)!important;border-radius:14px;background:#fff}
+.job::before{content:"";position:absolute;left:-25px;top:26px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid #0f766e}
+.job summary{padding:18px 20px!important;border-radius:14px}
+.job[open]{box-shadow:0 12px 30px -20px rgba(15,23,42,.3)}
+.job[open] summary{box-shadow:none!important;border-radius:14px 14px 0 0}
+.job>*:not(summary){padding-inline:20px}
+</style>
 <script>
 {
 /* ===== Edit these to update the site ===== */
 /* ===== EDIT: LINKS, resume, photo ===== */
-const RESUME_URL = "Sumit_Kumar_Yadav_Resume.pdf"; // your resume file on GitHub, named exactly resume.pdf
+const RESUME_URL = "Sumit_Kumar_Yadav_Resume.pdf"; // your resume file on GitHub, name must match exactly
 const GH = "https://github.com/sumitkryadav-automation";
 /* Photos: upload these files to an "images" folder next to index.html. Until a file exists, a clean placeholder shows instead. */
 const PHOTO = "Profile.jpg";
@@ -740,8 +828,8 @@ const addArrows = root => root.querySelectorAll(".btn:not(.noar):not([data-ar])"
 addArrows(document);
 /* marquee */
 /* ===== EDIT: SCROLLING STRIP words ===== */
-const MQ = ["Data Analyst","Power BI","SQL","Dashboards","Apps Script","Automation","Looker Studio","Excel VBA"];
-$("mt").innerHTML = MQ.concat(MQ).map(t => `<span>${t}</span>`).join("");
+const MQ = ["Power BI","Excel & VBA","SQL","Power Query","Looker Studio","Google Apps Script","Zoho Analytics","HubSpot CRM"];
+$("mt").innerHTML = `<em>Toolkit</em>` + MQ.filter(t => t !== "Data Analyst").map(t => `<span>${t}</span>`).join("");
 
 /* nav + progress */
 const nav = $("nav"), links = $("links"), menu = $("menu"), prog = $("prog");
@@ -749,7 +837,7 @@ const onS = () => { nav.classList.toggle("on", scrollY > 10); const h = document
 addEventListener("scroll", onS, {passive:true}); onS();
 menu.addEventListener("click", () => { const o = links.classList.toggle("open"); menu.setAttribute("aria-expanded", o); });
 links.addEventListener("click", e => { if (e.target.tagName === "A") { links.classList.remove("open"); menu.setAttribute("aria-expanded", false); } });
-const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.querySelectorAll("a").forEach(a => a.classList.toggle("act", a.getAttribute("href") === "#" + e.target.id)); }), {rootMargin:"-45% 0px -50% 0px"});
+const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) document.querySelectorAll("#links a").forEach(a => a.classList.toggle("act", a.getAttribute("href") === "#" + e.target.id)); }), {rootMargin:"-45% 0px -50% 0px"});
 ["about","skills","projects","process","showcase","experience","contact"].forEach(id => spy.observe($(id)));
 
 /* cursor dot (mouse only) */
@@ -762,7 +850,7 @@ if (matchMedia("(pointer:fine)").matches && !still) {
 
 /* rotating headline word */
 const rot = $("rot"), WORDS = ["decisions.","dashboards.","systems.","clarity."]; let wi = 0;
-if (!still) setInterval(() => { wi = (wi + 1) % WORDS.length; rot.classList.remove("swap"); void rot.offsetWidth; rot.textContent = WORDS[wi]; rot.classList.add("swap"); }, 2800);
+if (false) setInterval(() => { wi = (wi + 1) % WORDS.length; rot.classList.remove("swap"); void rot.offsetWidth; rot.textContent = WORDS[wi]; rot.classList.add("swap"); }, 2800);
 
 /* hero toy */
 const stage = $("stage"), btn = $("merge"), cnt = $("cnt");
@@ -824,7 +912,7 @@ const card = (p, feat) => `<article class="pc${feat ? " feat" : ""}" data-id="${
   <div class="pr"><b>${esc(p.rb)}</b><span>${esc(p.rs)}</span></div>
   <div class="tl">${p.tools.map(t => `<i>${esc(t)}</i>`).join("")}</div>
   <div class="pa"><button class="btn" type="button" data-open="${p.id}">Case study</button>${p.live ? `<a class="btn ghost" href="${p.live}" target="_blank" rel="noopener">Live demo</a>` : ""}${p.gh ? `<a class="btn ghost" href="${p.gh}" target="_blank" rel="noopener">GitHub</a>` : ""}</div></div></article>`;
-$("plist").innerHTML = card(PROJECTS[0], true) + `<div class="pg2">${PROJECTS.slice(1).map(p => card(p)).join("")}</div>`;
+$("plist").innerHTML = PROJECTS.map((p, i) => card(p, true).replace('class="pc feat', `class="pc feat${i % 2 ? " rev" : ""}`)).join("");
 addArrows($("plist"));
 const watchImg = (img, box) => { const bad = () => { box.classList.add("noimg"); box.closest(".pc")?.classList.add("noshot"); }; img.addEventListener("error", bad); if (!img.getAttribute("src")) bad(); else if (img.complete && !img.naturalWidth) bad(); };
 document.querySelectorAll(".shot").forEach(b => watchImg(b.querySelector("img"), b));
