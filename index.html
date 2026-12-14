@@ -918,7 +918,7 @@ if (matchMedia("(pointer:fine)").matches && !still) {
 
 /* rotating headline word */
 const rot = $("rot"), WORDS = ["decisions.","dashboards.","systems.","clarity."]; let wi = 0;
-if (false) setInterval(() => { wi = (wi + 1) % WORDS.length; rot.classList.remove("swap"); void rot.offsetWidth; rot.textContent = WORDS[wi]; rot.classList.add("swap"); }, 2800);
+if (!still) setInterval(() => { wi = (wi + 1) % WORDS.length; rot.classList.remove("swap"); void rot.offsetWidth; rot.textContent = WORDS[wi]; rot.classList.add("swap"); }, 2800);
 
 /* hero toy */
 const stage = $("stage"), btn = $("merge"), cnt = $("cnt");
