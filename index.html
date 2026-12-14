@@ -800,6 +800,45 @@ nav{background:rgba(246,248,252,.8)!important;backdrop-filter:blur(16px) saturat
 @media(pointer:fine){.cur,.ring{display:block}}
 @media(prefers-reduced-motion:reduce){body::before{animation:none}}
 </style>
+<style>
+/* compact impact numbers, still flip on click */
+.nums{margin-top:clamp(24px,3vw,36px)!important}
+.n{min-height:104px!important;cursor:pointer!important}
+.n .in{position:absolute!important;inset:0!important}
+.n.flip .in{transform:rotateY(180deg)!important}
+.n .fa{padding:16px 20px!important;flex-direction:row!important;align-items:center;gap:14px}
+.n .fa::after{content:"↻";position:absolute;right:12px;top:10px;font-size:13px;color:var(--dim);opacity:.7}
+.n .ba{display:flex!important;padding:12px 16px!important;font-size:13px!important;line-height:1.4;justify-content:center;gap:2px!important}
+.n .ba strong{font-size:13.5px!important}
+.n b{font-size:clamp(28px,2.6vw,36px)!important;flex:none}
+.n .fa>span:not(.hint){margin-top:0!important;font-size:14px!important;line-height:1.35}
+@media(max-width:860px){.n{min-height:130px!important}}
+@media(max-width:480px){.n{min-height:150px!important}.n .fa{flex-direction:column!important;align-items:flex-start;justify-content:center;gap:4px;padding:14px!important}.n .ba{font-size:12.5px!important}}
+.n .ba{background:linear-gradient(135deg,#0b1f3a,#1e40af)!important}
+/* tighter spacing everywhere */
+.band{padding-block:clamp(36px,4vw,56px)!important}
+.sh{margin-bottom:clamp(16px,2vw,24px)!important}
+.hero{padding-block:clamp(20px,3vw,44px) clamp(20px,2.5vw,32px)!important;gap:clamp(24px,4vw,64px)!important}
+.hero h1{margin-top:6px!important}
+.hero .lead{margin-top:14px!important}
+.hero .cta{margin-top:20px!important}
+.facts{margin-top:20px!important}
+.toyw{padding-bottom:clamp(24px,3vw,36px)!important}
+.stage{height:clamp(260px,26vw,330px)!important}
+.ab h2{margin-bottom:14px!important}
+.trait{padding:12px 4px!important}
+.pgrid{gap:16px!important}
+.pc.feat .shot{min-height:290px!important}
+.pb{padding:20px 24px!important;gap:8px!important}
+.skbox{padding:20px!important}
+.tabs{margin-bottom:16px!important}
+.job summary{padding:14px 18px!important}
+.ex{gap:clamp(24px,4vw,56px)!important}
+.note{margin-top:18px!important}
+.cways{margin-top:18px!important}
+form{padding:22px!important;gap:12px!important}
+footer{padding-block:22px!important}
+</style>
 <script>
 {
 /* ===== Edit these to update the site ===== */
